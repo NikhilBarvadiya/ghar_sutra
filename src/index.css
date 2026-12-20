@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f7f5f0;
+    color: #141518;
+  }
+
+  .font-editorial {
+    font-family: var(--font-display);
+  }
+
+  .font-display {
+    font-family: var(--font-sans);
+  }
+
+  .font-mono,
+  .tabular-nums {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.blueprint-grid {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.14) 1px, transparent 1px),
+    linear-gradient(to right, rgba(158, 123, 59, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(158, 123, 59, 0.08) 1px, transparent 1px);
+  background-size: 20px 20px, 20px 20px, 100px 100px, 100px 100px;
+}
+
+@keyframes gharsutra-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.gharsutra-marquee-track {
+  display: flex;
+  gap: 1.5rem;
+  padding-right: 1.5rem;
+  width: max-content;
+  animation: gharsutra-marquee 42s linear infinite;
+  will-change: transform;
+}
+
+.gharsutra-marquee-wrap:hover .gharsutra-marquee-track,
+.gharsutra-marquee-track[data-paused="true"] {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gharsutra-marquee-track {
+    animation: none;
+  }
+}
+

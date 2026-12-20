@@ -1,0 +1,6 @@
+{
+  "name": "GharSutra — AI Home Planner & Construction Marketplace",
+  "description": "AI-powered Indian home design, interactive 2D/3D floor planning, BOQ cost estimation, interior styling, and local Surat/Gujarat material & contractor marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
